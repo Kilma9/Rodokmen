@@ -22,5 +22,53 @@
   ],
   "status": "ok",
   "note": "Zápis č. 194 – narození Antonie (Zálomové)"
+ },
+ "liten_krest_zdenek_zajicek_1909": {
+  "boxes": [
+   [
+    0.05,
+    0.37,
+    0.95,
+    0.51
+   ]
+  ],
+  "status": "ok",
+  "note": "Matriční zápis"
+ },
+ "liten_krest_vilem_zajicek_1872": {
+  "boxes": [
+   [
+    0.06,
+    0.83,
+    0.95,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": "Matriční zápis"
+ },
+ "liten_snatek_ignac_zajicek_anna_zajickova_1869": {
+  "boxes": [
+   [
+    0.08,
+    0.2,
+    0.95,
+    0.46
+   ]
+  ],
+  "status": "ok",
+  "note": "Matriční zápis"
+ },
+ "liten_krest_ignac_zajicek_1847": {
+  "boxes": [
+   [
+    0.07,
+    0.59,
+    0.92,
+    0.78
+   ]
+  ],
+  "status": "ok",
+  "note": "Matriční zápis"
  }
 }

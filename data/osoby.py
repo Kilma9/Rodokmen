@@ -47,8 +47,9 @@ P = {
              note="Rodina neví nic; podle rodiny pocházel Vojtěch Dukony ze Slovenska."),
     13: dict(n="matka Vojtěcha Dukonyho", y="", st="unk", f=[],
              note="Rodina neví nic; Vojtěch Dukony pocházel podle rodiny ze Slovenska."),
-    14: dict(n="Zdeněk Zajíček", y="* 1909", st="fam", f=["* 1909"],
-             note="Otec Jarmily Zajíčkové. Rodina uvádí „Zdeněk nebo Zdenek“ – pravopis jména ověřit. Místo narození a úmrtí neznámé."),
+    14: dict(n="Zdeněk Miroslav Zajíček", y="* 1909", st="doc", f=["* 29. 1. 1909 Měňany čp. 34", "× 7. 10. 1945 Hostomice, Jarmila Šináglová"],
+             r=["liten_krest_zdenek_zajicek_1909"],
+             note="Otec Jarmily podle rodiny. Spojení podporuje shoda roku narození a jména manželky v okrajové poznámce křtu. Úmrtí neznámé."),
     15: dict(n="Jarmila Šináglová", y="* 1924", st="fam", f=["* 1924"],
              note="Matka Jarmily Zajíčkové, rozená Šináglová (pravopis ověřit). Rodina uvádí „Všeradice“ – nejspíš místo původu, upřesnit. Úmrtí neznámé."),
     16: dict(n="Václav Klíma", y="", st="doc", f=["officiál Československých státních drah (ČSD)", "bydliště Popovice čp. 41"],
@@ -63,6 +64,12 @@ P = {
     19: dict(n="Růžena Knorová", y="* 1881", st="doc", f=["* 12. 3. 1881 Bělč čp. 15 (?)", "× květen 1905 (?), František Zálom"],
              r=["pocaply_krest_antonie_zalomova_1909", "pocaply_snatek_bohuslav_klima_antonie_zalomova_1937"],
              note="Matka Antonie Zálomové; roz. Knorová z Bělče čp. 15 (hejtmanství Rakovník). Místo narození odvozeno z bydliště rodičů, přímo zapsané není."),
+    28: dict(n="Vilém Zajíček", y="* 1872", st="doc", f=["* 28. 4. 1872 Měňany čp. 34", "mlynář"],
+             r=["liten_krest_zdenek_zajicek_1909", "liten_krest_vilem_zajicek_1872"],
+             note="Otec Zdeňka Miroslava. V roce 1909 mlynář v Měňanech čp. 34."),
+    29: dict(n="Aloisie Zykánová", y="", st="doc", f=["z Vinařic čp. 19"],
+             r=["liten_krest_zdenek_zajicek_1909"],
+             note="Matka Zdeňka Miroslava. Čtení jména a příjmení ověřit dalším zápisem."),
     36: dict(n="Antonín Zálom", y="", st="doc", f=["kovář nebo kolář (čtení nejisté)", "Olešná čp. 62"],
              r=["pocaply_krest_antonie_zalomova_1909"],
              note="Otec Františka Zálomy, Olešná čp. 62 (okr. Rokycany)."),
@@ -75,6 +82,24 @@ P = {
     39: dict(n="Barbora Svobodová", y="", st="doc", f=["z Lubné čp. 15"],
              r=["pocaply_krest_antonie_zalomova_1909"],
              note="Matka Růženy Knorové; Lubná, hejtmanství Rakovník."),
+    56: dict(n="Ignác Zajíček", y="* 1847", st="doc", f=["* 12. 7. 1847 Měňany čp. 30 (?)", "mlynář", "× 18. 5. 1869 Měňany, Anna Zajíčková"],
+             r=["liten_krest_vilem_zajicek_1872", "liten_snatek_ignac_zajicek_anna_zajickova_1869", "liten_krest_ignac_zajicek_1847"],
+             note="Datum a rodiče u křtu odpovídají údajům ve sňatku. Křest uvádí čp. 30, pozdější zápisy čp. 34; ověřit rozdíl čísel a totožnost dalším pramenem."),
+    57: dict(n="Anna Zajíčková", y="* 1852", st="doc", f=["* 17. 1. 1852", "× 18. 5. 1869 Měňany, Ignác Zajíček"],
+             r=["liten_krest_vilem_zajicek_1872", "liten_snatek_ignac_zajicek_anna_zajickova_1869"],
+             note="Datum narození podle zápisu o sňatku, její křest zatím nevyhledán."),
+    58: dict(n="Josef Zykán", y="", st="doc", f=["rolník ve Vinařicích čp. 19"],
+             r=["liten_krest_zdenek_zajicek_1909"], note="Otec Aloisie; příjmení ověřit dalším zápisem."),
+    59: dict(n="Ludmila Novotná", y="", st="doc", f=["z Malé Chraštice čp. 9 (?)"],
+             r=["liten_krest_zdenek_zajicek_1909"], note="Matka Aloisie; čtení příjmení a místa ověřit."),
+    112: dict(n="Václav Zajíček", y="", st="doc", f=["mlynář v Měňanech čp. 34"],
+              r=["liten_krest_vilem_zajicek_1872", "liten_snatek_ignac_zajicek_anna_zajickova_1869"], note="Otec Ignáce; při Vilémově křtu 1872 již označen jako zemřelý."),
+    113: dict(n="Anna Vojtěchová", y="", st="doc", f=["z Hobšovic čp. 16"],
+              r=["liten_snatek_ignac_zajicek_anna_zajickova_1869", "liten_krest_vilem_zajicek_1872"], note="Matka Ignáce."),
+    114: dict(n="František Zajíček", y="", st="doc", f=["rolník v Měňanech čp. 14"],
+              r=["liten_snatek_ignac_zajicek_anna_zajickova_1869", "liten_krest_vilem_zajicek_1872"], note="Otec Anny Zajíčkové."),
+    115: dict(n="Marie Veselá", y="", st="doc", f=["z Měňan čp. 14"],
+              r=["liten_snatek_ignac_zajicek_anna_zajickova_1869", "liten_krest_vilem_zajicek_1872"], note="Matka Anny Zajíčkové."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:
@@ -82,6 +107,7 @@ P = {
 LINES = {
     8: ("Klímové", "Bohuslav Klíma se narodil 1903 v Plzni v rodině železničního úředníka Václava Klímy; později rodina žila v Popovicích u Králova Dvora."),
     9: ("Zálomové", "Antonie Zálomová z Trubína a Králova Dvora; její otec František pocházel z Olešné u Rokycan, matka Růžena z Bělče u Rakovníka."),
+    14: ("Zajíčkovi", "Zdeněk Miroslav Zajíček se narodil v Měňanech v mlynářské rodině; jeho otec Vilém a děd Ignác byli mlynáři."),
 }
 
 # Příbuzní mimo přímou linii (sourozenci, strýcové…): k = číslo předka, ke kterému patří.
