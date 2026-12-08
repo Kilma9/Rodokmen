@@ -33,6 +33,22 @@ P = {
             note="Úmrtí podle rodiny asi 2020. Rok a místo narození neznámé, pravopis příjmení ověřit."),
     7: dict(n="Jarmila Zajíčková", y="*", st="fam", f=[],
             note="Žijící – údaje jen základní. Rok narození neznámý."),
+    8: dict(n="Bohuslav Klíma", y="* 1903", st="fam", f=["* 2. 1. 1903"],
+            note="Otec Václava Klímy. Místo narození neznámé, úmrtí neznámé."),
+    9: dict(n="Antonie Zálomová", y="* 1909", st="fam", f=["* 23. 11. 1909"],
+            note="Matka Václava Klímy. Místo narození neznámé, úmrtí neznámé."),
+    10: dict(n="František Kerles", y="* 1907", st="fam", f=["* 7. 8. 1907"],
+             note="Otec Jaroslavy Kerlesové. Místo narození neznámé, úmrtí neznámé."),
+    11: dict(n="Antonie Rešlová", y="* 1906", st="fam", f=["* 6. 6. 1906"],
+             note="Matka Jaroslavy Kerlesové, za svobodna Rešlová. Místo narození neznámé, úmrtí neznámé."),
+    12: dict(n="otec Vojtěcha Dukonyho", y="", st="unk", f=[],
+             note="Rodina neví nic; podle rodiny pocházel Vojtěch Dukony ze Slovenska."),
+    13: dict(n="matka Vojtěcha Dukonyho", y="", st="unk", f=[],
+             note="Rodina neví nic; Vojtěch Dukony pocházel podle rodiny ze Slovenska."),
+    14: dict(n="Zdeněk Zajíček", y="* 1909", st="fam", f=["* 1909"],
+             note="Otec Jarmily Zajíčkové. Rodina uvádí „Zdeněk nebo Zdenek“ – pravopis jména ověřit. Místo narození a úmrtí neznámé."),
+    15: dict(n="Jarmila Šináglová", y="* 1924", st="fam", f=["* 1924"],
+             note="Matka Jarmily Zajíčkové, rozená Šináglová (pravopis ověřit). Rodina uvádí „Všeradice“ – nejspíš místo původu, upřesnit. Úmrtí neznámé."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:
