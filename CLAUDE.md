@@ -11,3 +11,4 @@ Tohle je projekt rodokmenu vedený skillem **rodokmen**. Na začátku každé ko
 - Python: `python3` je nefunkční alias. Používej `& "$env:LOCALAPPDATA\Programs\Python\Python312\python.exe" -I -X utf8` místo `python3 -I`.
 - ImageMagick jen jako `magick`, nikdy `convert`. Node (`C:\Program Files\nodejs`) a ImageMagick jsou v PATH až po restartu terminálu.
 - Skripty `.sh` přes Git Bash (`bash tools/…`). Delší skripty zapisuj do souboru v `pracovni/`, ne heredoc.
+- Prohlížeč pro archivy (SOA Praha, MZA…): ve VS Code jsou vestavěné nástroje integrovaného prohlížeče (otevřít stránku, snímek stránky, Playwright kód); doplněk `claude plugin install playwright` tu není potřeba. Pravidla brzdy platí i tady: mezi dvěma stránkami archivu aspoň 10 s.
