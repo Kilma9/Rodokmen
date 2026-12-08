@@ -4,8 +4,8 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Pro koho
-- Výchozí osoba: (doplnit – jméno, rok a místo narození)
-- Kdo s Claudem pracuje a jak chce komunikovat: (doplnit)
+- Výchozí osoba: Jakub Klíma, nar. 1990 v Berouně
+- Kdo s Claudem pracuje a jak chce komunikovat: Jakub, česky, stručně
 
 ## Kde co je
 | Soubor | Obsah |
@@ -34,4 +34,5 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- (zatím nic)
+- Fáze 1 (rozhovor): zapsáno 7 osob (výchozí osoba, rodiče, prarodiče). Chybí: roky narození prarodičů, jejich rodiště, řemesla, pradědečci, dokumenty od rodiny.
+- Další krok: zjistit pradědečky/prababičky a místa (okolí Berouna), pak hledat v matrikách SOA Praha (Beroun) – jen v prohlížeči.

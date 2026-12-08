@@ -19,6 +19,20 @@
 # Neznámý otec nemanželského dítěte: dict(n="otec neuveden", st="unk", f=[], note="…")
 
 P = {
+    1: dict(n="Jakub Klíma", y="* 1990", st="fam", sex="M", f=["* 1990 Beroun"],
+            note="Výchozí osoba. Žijící – údaje jen základní."),
+    2: dict(n="Martin Klíma", y="* 1964", st="fam", f=["* 1964 Beroun"],
+            note="Žijící – údaje jen základní."),
+    3: dict(n="Eva Dukonyová", y="* 1969", st="fam", f=["* 1969 Beroun"],
+            note="Žijící – údaje jen základní. Pravopis rodného příjmení ověřit v matrice."),
+    4: dict(n="Václav Klíma", y="1938–asi 2016", st="fam", f=["* 1938"],
+            note="Úmrtí podle rodiny 2016 nebo 2017. Místo narození neznámé."),
+    5: dict(n="Jaroslava Kerlesová", y="* asi 1944", st="fam", f=["* asi 1944"],
+            note="Žijící – údaje jen základní. Rok narození podle rodiny přibližný."),
+    6: dict(n="Vojtěch Dukony", y="† asi 2020", st="fam", f=[],
+            note="Úmrtí podle rodiny asi 2020. Rok a místo narození neznámé, pravopis příjmení ověřit."),
+    7: dict(n="Jarmila Zajíčková", y="*", st="fam", f=[],
+            note="Žijící – údaje jen základní. Rok narození neznámý."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:
