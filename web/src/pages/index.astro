@@ -1,13 +1,15 @@
 ---
+import { baseUrl } from '../lib/data.js';
 import Base from '../layouts/Base.astro';
 import { stats, lines, href, config, linesTitle } from '../lib/data.js';
-import fan from '../generated/fan.svg?raw';
+import rawFan from '../generated/fan.svg?raw';
 import FamilyMap from '../components/FamilyMap.astro';
 import site from '../data/site.json';
 import { frontmatter as pribeh } from '../generated/pribeh.md';
 const lineList = Object.values(lines).sort((a, b) => a.k - b.k);
 const uvod = config.uvod ?? {};
 const cards = config.zajimavosti_na_uvodu ?? [];
+const fan = rawFan.replaceAll('href="/osoba/', `href="${baseUrl('/osoba/')}`);
 ---
 <Base title="" wide>
   <h1>{config.nazev || 'Rodokmen'}</h1>
@@ -17,10 +19,10 @@ const cards = config.zajimavosti_na_uvodu ?? [];
       <div>
         {uvod.nadpis && <h2>{uvod.nadpis}</h2>}
         {(uvod.odstavce ?? []).map((t) => <p>{t}</p>)}
-        {config.maPribeh && <a class="btn" href="/pribehy/">{config.pribeh?.tlacitko || `Přečíst: ${pribeh.title}`} →</a>}
+        {config.maPribeh && <a class="btn" href={baseUrl('/pribehy/')}>{config.pribeh?.tlacitko || `Přečíst: ${pribeh.title}`} →</a>}
       </div>
       {uvod.foto && (
-        <a href={config.maPribeh ? '/pribehy/' : `/img/${uvod.foto}.jpg`}><img src={`/img/${uvod.foto}.jpg`} alt={uvod.foto_popis || ''} /></a>
+        <a href={config.maPribeh ? baseUrl('/pribehy/') : baseUrl(`/img/${uvod.foto}.jpg`)}><img src={baseUrl(`/img/${uvod.foto}.jpg`)} alt={uvod.foto_popis || ''} /></a>
       )}
     </section>
   )}
@@ -30,7 +32,7 @@ const cards = config.zajimavosti_na_uvodu ?? [];
       <div>
         <h2>{pribeh.title}</h2>
         {pribeh.lead && <p>{pribeh.lead}</p>}
-        <a class="btn" href="/pribehy/">{config.pribeh?.tlacitko || 'Přečíst příběh'} →</a>
+        <a class="btn" href={baseUrl('/pribehy/')}>{config.pribeh?.tlacitko || 'Přečíst příběh'} →</a>
       </div>
     </section>
   )}
@@ -47,10 +49,10 @@ const cards = config.zajimavosti_na_uvodu ?? [];
       <h2>Zajímavosti</h2>
       <div class="grid2">
         {cards.map((c) => (
-          <a class="card card-link" href="/zajimavosti/"><h3>{c.nadpis}</h3><p class="small muted">{c.text}</p></a>
+          <a class="card card-link" href={baseUrl('/zajimavosti/')}><h3>{c.nadpis}</h3><p class="small muted">{c.text}</p></a>
         ))}
       </div>
-      <p><a href="/zajimavosti/">Všechny zajímavosti →</a></p>
+      <p><a href={baseUrl('/zajimavosti/')}>Všechny zajímavosti →</a></p>
     </>
   )}
 
@@ -58,7 +60,7 @@ const cards = config.zajimavosti_na_uvodu ?? [];
     <>
       <h2>Kde žili naši předci</h2>
       <FamilyMap height="420px" compact />
-      <p><a href="/mapa/">Celá mapa se jmény a filtrem rodů →</a></p>
+      <p><a href={baseUrl('/mapa/')}>Celá mapa se jmény a filtrem rodů →</a></p>
     </>
   )}
 
@@ -77,6 +79,6 @@ const cards = config.zajimavosti_na_uvodu ?? [];
   )}
 
   <h2>Rodokmen</h2>
-  <div class="fan-preview"><a class="cover" href="/vejir/" aria-label="Otevřít vějíř předků přes celou obrazovku"></a><Fragment set:html={fan} /></div>
-  <p><a class="btn" href="/vejir/">Otevřít vějíř předků přes celou obrazovku →</a> <a href="/predci/" style="margin-left:1rem">nebo seznam všech předků</a></p>
+  <div class="fan-preview"><a class="cover" href={baseUrl('/vejir/')} aria-label="Otevřít vějíř předků přes celou obrazovku"></a><Fragment set:html={fan} /></div>
+  <p><a class="btn" href={baseUrl('/vejir/')}>Otevřít vějíř předků přes celou obrazovku →</a> <a href={baseUrl('/predci/')} style="margin-left:1rem">nebo seznam všech předků</a></p>
 </Base>

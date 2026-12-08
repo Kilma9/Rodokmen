@@ -13,11 +13,13 @@ export const byK = Object.fromEntries([
 ]);
 export const lineByK = Object.fromEntries(Object.values(lines).map((l) => [l.k, l]));
 
+export const baseUrl = (path) => `${import.meta.env.BASE_URL.replace(/\/$/, '')}${path}`;
+
 export const href = {
-  person: (slug) => `/osoba/${slug}/`,
-  family: (id) => `/rodina/${id}/`,
-  line: (slug) => `/rod/${slug}/`,
-  record: (key) => `/zdroj/${key}/`,
+  person: (slug) => baseUrl(`/osoba/${slug}/`),
+  family: (id) => baseUrl(`/rodina/${id}/`),
+  line: (slug) => baseUrl(`/rod/${slug}/`),
+  record: (key) => baseUrl(`/zdroj/${key}/`),
 };
 
 /** Sortable number from dates like "12. 5. 1811", "3/1867", "12/1790", "1797". */

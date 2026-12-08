@@ -7,6 +7,7 @@ web/src/data/site.json, web/src/generated/*, web/public/{img,zdroje}, web/public
 web/nginx.conf, web/apache.htaccess a web/netlify/edge-functions/brana.js.
 
 Spouští se z web/ příkazem `npm run data` (nebo přímo `python3 -I tools/export_web.py`, na Windows `python -I -X utf8 …`).
+Při sestavení pod cestou (např. GitHub Pages) musí mít `npm run data` i `npm run build` stejné SITE_BASE.
 """
 import hashlib, html, json, os, re, shutil, subprocess, sys, unicodedata
 if sys.argv[1:2] in (["-h"], ["--help"]):   # nápověda místo pádu
@@ -397,12 +398,16 @@ def main():
 
     write(os.path.join(WEB, "src", "data", "site.json"), json.dumps(site, ensure_ascii=False, indent=1))
     gen_dir = os.path.join(WEB, "src", "generated")
+    base = os.environ.get("SITE_BASE", "").rstrip("/")
+    def markdown_base(text):
+        text = re.sub(r"(\]\()/(?!/)", lambda m: m.group(1) + base + "/", text)
+        return re.sub(r"""((?:href|src)=["'])/(?!/)""", lambda m: m.group(1) + base + "/", text)
     for src, dst in (("archivni_dotazy.md", "dotazy.md"), ("research_log.md", "denik.md"), ("zajimavosti.md", "zajimavosti.md")):
         path = os.path.join(DATA, src)
         text = open(path, encoding="utf-8-sig").read() if os.path.exists(path) else ""
-        write(os.path.join(gen_dir, dst), strip_comments(re.sub(r"^# .*\n", "", text, count=1)))
+        write(os.path.join(gen_dir, dst), markdown_base(strip_comments(re.sub(r"^# .*\n", "", text, count=1))))
     story = os.path.join(DATA, "pribeh.md")
-    write(os.path.join(gen_dir, "pribeh.md"), strip_comments(open(story, encoding="utf-8-sig").read()) if has_story else "---\ntitle: Příběh\nlead: ''\n---\n")
+    write(os.path.join(gen_dir, "pribeh.md"), markdown_base(strip_comments(open(story, encoding="utf-8-sig").read())) if has_story else "---\ntitle: Příběh\nlead: ''\n---\n")
 
     hrefs = os.path.join(gen_dir, "fan_hrefs.json")
     json.dump({k: f"/osoba/{s}/" for k, s in slugs.items()}, open(hrefs, "w", encoding="utf-8", newline="\n"))

@@ -1,4 +1,5 @@
 ---
+import { baseUrl } from '../lib/data.js';
 import Base from '../layouts/Base.astro';
 import { Content } from '../generated/zajimavosti.md';
 import { lines, linesTitle } from '../lib/data.js';
@@ -10,6 +11,6 @@ import { lines, linesTitle } from '../lib/data.js';
 
   <div class="next-step">
     <p><strong>Ponořte se hlouběji:</strong> projděte si jednotlivé rody, podívejte se na mapě, kde předci žili, nebo najděte kohokoli ve vějíři všech předků.</p>
-    <p><a class="btn" href="/rody/">{linesTitle(Object.keys(lines).length)} →</a> <a class="btn" href="/mapa/">Mapa →</a> <a class="btn" href="/vejir/">Vějíř předků →</a></p>
+    <p><a class="btn" href={baseUrl('/rody/')}>{linesTitle(Object.keys(lines).length)} →</a> <a class="btn" href={baseUrl('/mapa/')}>Mapa →</a> <a class="btn" href={baseUrl('/vejir/')}>Vějíř předků →</a></p>
   </div>
 </Base>

@@ -1,8 +1,10 @@
 ---
+import { baseUrl } from '../lib/data.js';
 import Base from '../layouts/Base.astro';
-import fan from '../generated/fan.svg?raw';
+import rawFan from '../generated/fan.svg?raw';
 import { people } from '../lib/data.js';
 const names = [...new Set(Object.values(people).filter((p) => p.k > 1).map((p) => p.name))].sort((a, b) => a.localeCompare(b, 'cs'));
+const fan = rawFan.replaceAll('href="/osoba/', `href="${baseUrl('/osoba/')}`);
 ---
 <Base title="Vějíř předků" full>
   <div class="fan-bar">

@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { config } from '../lib/data.js';
+import { baseUrl, config } from '../lib/data.js';
 const siteName = config.nazev || 'Rodokmen';
 const { title, description = config.popis || siteName, wide = false, wider = false, full = false } = Astro.props;
 const path = Astro.url.pathname;
@@ -9,7 +9,7 @@ const groups = [
   [['/rody/', 'Rody'], ['/mapa/', 'Mapa'], ['/vejir/', 'Vějíř'], ['/predci/', 'Předci'], ['/zapisy/', 'Zápisy'], ['/hledame/', 'Co hledáme']],
   [['/hledat/', 'Hledat']],
 ];
-const current = (url) => ((url === '/' ? path === '/' : path.startsWith(url)) ? 'page' : undefined);
+const current = (url) => ((url === '/' ? path === baseUrl('/') : path.startsWith(baseUrl(url))) ? 'page' : undefined);
 ---
 <!doctype html>
 <html lang="cs">
@@ -23,12 +23,12 @@ const current = (url) => ((url === '/' ? path === '/' : path.startsWith(url)) ? 
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="/">{siteName}</a>
+      <a class="brand" href={baseUrl('/')}>{siteName}</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav">
         {groups.map((g, i) => (
           <div class={`nav-group nav-group-${i + 1}`}>
-            {g.map(([url, label]) => <a href={url} aria-current={current(url)}>{label}</a>)}
+            {g.map(([url, label]) => <a href={baseUrl(url)} aria-current={current(url)}>{label}</a>)}
           </div>
         ))}
       </nav>
@@ -44,7 +44,7 @@ const current = (url) => ((url === '/' ? path === '/' : path.startsWith(url)) ? 
       <slot />
     </main>
     {!full && <footer class="site-footer">
-      {config.zapati || 'Dohledáno v digitalizovaných matrikách'} · rodinný web, neveřejný
+      {config.zapati || 'Dohledáno v digitalizovaných matrikách'} · rodinný web
     </footer>}
   </body>
 </html>

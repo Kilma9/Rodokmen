@@ -1,9 +1,53 @@
+name: Build and deploy Pages
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      SITE_BASE: /Rodokmen
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      - uses: withastro/action@v6
+      - run: npm ci
+        working-directory: web
+      # Pages does not run the family-login gate; require an explicitly open site.
+      - run: |
+          python -c "import json, sys; login = json.load(open('data/web.json', encoding='utf-8')).get('prihlaseni', {}); sys.exit(0 if login.get('otevreny') is True and not login.get('odpoved') else 'GitHub Pages is public: set prihlaseni.otevreny to true and remove the login answer to deploy.')"
+      - run: npm run data -- --nasazeni
+        working-directory: web
+      - run: npm run build
+        working-directory: web
+      - uses: actions/upload-pages-artifact@v3
         with:
-          path: ./web
-          node-version: 24
-          build-cmd: npm run data && npm run build
+          path: web/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
