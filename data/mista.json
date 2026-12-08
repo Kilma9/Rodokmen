@@ -1,1 +1,51 @@
-{}
+{
+ "Počaply": {
+  "re": "Počaply",
+  "dotaz": "Počaply, Králův Dvůr",
+  "lat": 49.9419,
+  "lon": 14.0237,
+  "osm": "Počaply, Karlova Huť, Králův Dvůr, okres Beroun, Středočeský kraj, 267 01, Česko"
+ },
+ "Popovice": {
+  "re": "Popovice",
+  "dotaz": "Popovice, Králův Dvůr",
+  "lat": 49.9276,
+  "lon": 14.0209,
+  "osm": "Popovice, Králův Dvůr, okres Beroun, Středočeský kraj, 267 01, Česko"
+ },
+ "Králův Dvůr": {
+  "re": "Králův Dvůr|Králově Dvoře",
+  "dotaz": "Králův Dvůr, Beroun",
+  "lat": 49.9475,
+  "lon": 14.0395,
+  "osm": "Králův Dvůr, okres Beroun, Středočeský kraj, Česko"
+ },
+ "Trubín": {
+  "re": "Trubín",
+  "dotaz": "Trubín, Beroun",
+  "lat": 49.9437,
+  "lon": 14.0022,
+  "osm": "Trubín, okres Beroun, Středočeský kraj, Česko"
+ },
+ "Plzeň": {
+  "re": "Plzeň",
+  "dotaz": "Plzeň, Česko",
+  "lat": 49.7477,
+  "lon": 13.3775,
+  "osm": "Plzeň, okres Plzeň-město, Plzeňský kraj, Česko"
+ },
+ "Olešná": {
+  "re": "Olešná",
+  "dotaz": "Olešná, Rokycany",
+  "lat": 49.8773,
+  "lon": 13.5498,
+  "osm": "Olešná, Němčovice, okres Rokycany, Plzeňský kraj, 338 29, Česko"
+ },
+ "Lubná": {
+  "re": "Lubná",
+  "dotaz": "Lubná, Rakovník",
+  "lat": 50.0772,
+  "lon": 13.7006,
+  "osm": "Lubná, okres Rakovník, Středočeský kraj, 270 36, Česko"
+ }
+}

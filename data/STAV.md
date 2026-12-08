@@ -34,5 +34,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- Fáze 1 (rozhovor): zapsáno 7 osob (výchozí osoba, rodiče, prarodiče). Chybí: roky narození prarodičů, jejich rodiště, řemesla, pradědečci, dokumenty od rodiny.
-- Další krok: zjistit pradědečky/prababičky a místa (okolí Berouna), pak hledat v matrikách SOA Praha (Beroun) – jen v prohlížeči.
+- Fáze 1 (rozhovor): zapsáno 7 osob (výchozí osoba, rodiče, prarodiče) + 8 pradědečků/prababiček z rodiny.
+- Fáze 2 (matriky, SOA Praha eBadatelna, farnost Počaply u Berouna = Králův Dvůr, Popovice, Trubín): 2 doložené zápisy – sňatek 14. 8. 1937 Bohuslav Klíma × Antonie Zálomová (Počaply 27, snímek 203) a narození Antonie 23. 11. 1909 (Počaply 26, snímek 205). Doloženo celkem 10 předků (Klímové, Zálomové; prapředci Olešná u Rokycan, Bělč u Rakovníka, Lubná).
+- Další krok: (1) narození Bohuslava Klímy 2. 1. 1903 Plzeň, Rokycanova 11 (SOA Plzeň, Porta fontium; farnost zjistit) a sňatek jeho rodičů Václava Klímy × Anny Krejčové; (2) větev Zajíčků (Měňany, Všeradice) a Kerlesů (Popovice?) – sňatky rodičů se nenašly; (3) Bělč nemá souřadnice na mapě (OSM ji nenašlo).
+- Prohlížeč: ve VS Code integrovaný prohlížeč (viz CLAUDE.md); snímky se ukládají přes `locator.screenshot({path})` na plátno s plným snímkem.

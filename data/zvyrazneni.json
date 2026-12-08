@@ -1,1 +1,26 @@
-{}
+{
+ "pocaply_snatek_bohuslav_klima_antonie_zalomova_1937": {
+  "boxes": [
+   [
+    0.0,
+    0.03,
+    1.0,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": "Zápis č. 29 – sňatek Bohuslava Klímy a Antonie Zálomové"
+ },
+ "pocaply_krest_antonie_zalomova_1909": {
+  "boxes": [
+   [
+    0.0,
+    0.13,
+    0.99,
+    0.72
+   ]
+  ],
+  "status": "ok",
+  "note": "Zápis č. 194 – narození Antonie (Zálomové)"
+ }
+}
