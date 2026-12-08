@@ -1,0 +1,9 @@
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: withastro/action@v6
+        with:
+          path: ./web
+          node-version: 24
+          build-cmd: npm run data && npm run build
