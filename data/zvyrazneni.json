@@ -70,5 +70,17 @@
   ],
   "status": "ok",
   "note": "Matriční zápis"
+ },
+ "plzen_krest_bohuslav_klima_1903": {
+  "boxes": [
+   [
+    0.02,
+    0.45,
+    0.98,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": "Zápis č. 39 – narození Bohuslava Klímy"
  }
 }
